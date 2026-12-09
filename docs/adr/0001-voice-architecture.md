@@ -4,10 +4,6 @@
 **Status**: Accepted 2026-09-14 — Option B (two connections), confirmed by user after pre-registered Probe A (spikes/protocol/PROBE_A_SPEC.md + addendum): P3 strong prompt valid FAIL (4 transcripts, 4 replies); corrected P2 (vad_threshold 1.0, min_silence 1000, max_silence 10000) INVALID — accepted by server but 0 speech detected; P1 silence PASS (non-decisive); docs show no reply-suppression control.
 **Deciders**: Vishal Patel
 
-> **Amended 2026-09-17 — read this before the option list below.** Option B was
-> accepted and shipped, but two parts of it as written here never made it into the
-> product. See [Amendment: what actually shipped](#amendment-2026-09-17--what-actually-shipped)
-> at the end.
 
 ## Context
 
