@@ -2,7 +2,7 @@
 
 Live sales-call compliance guardian: it listens to a sales rep, checks what they say against the signed contract, and speaks the exact clause back the moment they contradict it.
 
-Built for the [lablab.ai AssemblyAI Voice Agent Hackathon](https://lablab.ai/ai-hackathons/assemblyai-voice-agent-hackathon) (deadline Sep 30 2026). **Status: live at [https://clausecatcher.onrender.com](https://clausecatcher.onrender.com), demo recorded, runs end to end.**
+ **Status: live at [https://clausecatcher.onrender.com](https://clausecatcher.onrender.com), demo recorded, runs end to end.**
 
 ## The problem
 
